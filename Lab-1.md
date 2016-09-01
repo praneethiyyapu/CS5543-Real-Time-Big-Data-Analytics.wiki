@@ -1,8 +1,8 @@
-Lab Assignment 1:
+### Lab Assignment 1:
 
-Question: Spark Programming - Write a program (Java or Scala) using IntelliJ for counting sentence and displaying it in a sorted order.
+### Question: Spark Programming - Write a program (Java or Scala) using IntelliJ for counting sentence and displaying it in a sorted order.
 
-Implementation: 
+### Implementation: 
 In this lab we are going to count sentences from a given input file and display them in a sorted order.  
  
 The program for accomplishing the above has been written in scala using IntelliJ IDEA  
@@ -16,7 +16,7 @@ You can see the key value pair as below with the key being the sentence and valu
 Also the sentences are sorted by the key.  
 
 
-Screenshots:
+### Screenshots:
 ![Running the program successfully](https://github.com/praneethiyyapu/CS5543-Real-Time-Big-Data-Analytics/blob/master/Documentation/Lab%201/Images/Spark-Running.jpg)
 
 ![Input](https://github.com/praneethiyyapu/CS5543-Real-Time-Big-Data-Analytics/blob/master/Documentation/Lab%201/Images/Input.jpg)
