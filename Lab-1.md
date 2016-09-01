@@ -1,6 +1,7 @@
 ### Lab Assignment 1:
 
-### Question: Spark Programming - Write a program (Java or Scala) using IntelliJ for counting sentence and displaying it in a sorted order.
+### Question:   
+Spark Programming - Write a program (Java or Scala) using IntelliJ for counting sentence and displaying it in a sorted order.
 
 ### Implementation: 
 In this lab we are going to count sentences from a given input file and display them in a sorted order.  
