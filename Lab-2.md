@@ -29,7 +29,7 @@ Displaying the words with even length from a given text input file.
 ### Transformations used are:
 1.**map: **
 
-**val stripped_data = main_filter.map(e => e.stripPrefix(",").stripSuffix(",").stripPrefix(".").stripSuffix(".").trim)**
+**val stripped_data = main_filter.map(e =>e.stripPrefix(",").stripSuffix(",").stripPrefix(".").stripSuffix(".").trim)**
 
 this strips of the comma or period appended/prepended to the output
 
