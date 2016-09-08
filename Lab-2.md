@@ -30,27 +30,32 @@ Displaying the words with even length from a given text input file.
 1.**map: **
 
 **val stripped_data = main_filter.map(e => e.stripPrefix(",").stripSuffix(",").stripPrefix(".").stripSuffix(".").trim)**
+
 this strips of the comma or period appended/prepended to the output
 
 2.**flatMap:**
 
 **val fil_input = input.flatMap((line=>{line.split(" ").filter(_.nonEmpty)}))**
+
 this takes the input file and goes line by line and splits the tokens using " "(space) as a delimiter. It also filters out the empty tokens
 
 3.**filter:**
 
 **val main_filter = (fil_input.filter(e => e.stripPrefix(",").stripSuffix(",").trim.length%2==0))**
+
 In this step the filtering takes place such that only the words with even length are stored in our main_filter
 
 ### Actions used are:
 1.**collect:**
 
 **val console_data = stripped_data.collect()**
+
 in order to view the content of the RDD, in other words to output on the console we use collect()
 
 2.**saveAsTextFile:**
 
 **stripped_data.saveAsTextFile("output")**
+
 this saves the output in the output folder in part files.
 
 ### Screenshots: 
