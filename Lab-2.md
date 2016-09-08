@@ -27,7 +27,7 @@ Displaying the words with even length from a given text input file.
 •You can see that only the words with even length are displayed.
 
 ### Transformations used are:
-1.**map: **
+1.**map:**
 
 **val stripped_data = main_filter.map(e =>e.stripPrefix(",").stripSuffix(",").stripPrefix(".").stripSuffix(".").trim)**
 
