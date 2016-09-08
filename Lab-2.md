@@ -36,9 +36,11 @@ Write a spark program with an interesting use case using text data as the input 
 ![](https://github.com/praneethiyyapu/CS5543-Real-Time-Big-Data-Analytics/blob/master/Documentation/Lab%202/Screenshots/console_output.JPG)
 
 •Output partfile 0
+
 ![](https://github.com/praneethiyyapu/CS5543-Real-Time-Big-Data-Analytics/blob/master/Documentation/Lab%202/Screenshots/part0_outputfile.JPG)
 
 •Output partfile 1
+
 ![](https://github.com/praneethiyyapu/CS5543-Real-Time-Big-Data-Analytics/blob/master/Documentation/Lab%202/Screenshots/part1_outputfile.JPG)
  
 
